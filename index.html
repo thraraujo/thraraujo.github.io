@@ -3,119 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic website of Thiago Araujo, theoretical physicist at Fluminense Federal University (UFF).">
     <title>Thiago Araujo</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="container">
-    <header>
-        <h1>Thiago Araujo</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="teaching.html">Teaching</a></li>
-                <li><a href="stuff.html">My stuff</a></li>
-                <li><a href="links.html">Links</a></li>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-        <section id="home">
-            <h2><u>Home</u></h2>
-            <p>
-            I am a theoretical physicist currently working as a Junior Professor at the Department of Physics of
-            Fluminense Federal University (UFF). My research interests are in mathematical physics, with
-            emphasis on integrable systems, conformal field theory, algebraic and representation-theoretic
-            structures, and topological strings.
-            </p>
-        </section>
-        
-        <section id="shortcv">
-            <h2><u>Short Curriculum Vitae</u></h2>
-            <ul>
-                <li>
-                <strong>Junior Professor</strong>, Fluminense Federal University, Brazil
-                <span>(2024–present)</span>
-                </li>
+    <div class="container layout-sidebar">
+        <!-- Shared identity and navigation -->
+        <header class="sidebar">
+            <h1><a href="index.html">Thiago Araujo</a></h1>
+            <p class="affiliation">Theoretical physicist<br>Fluminense Federal University</p>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="teaching.html">Teaching</a></li>
+                    <li><a href="stuff.html">Personal</a></li>
+                </ul>
+            </nav>
+            <div class="profiles">
+                <h2>Academic profiles</h2>
+                <ul>
+                    <li><a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true">INSPIRE-HEP</a></li>
+                    <li><a href="https://arxiv.org/a/araujo_t_2.html">arXiv</a></li>
+                    <li><a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en">Google Scholar</a></li>
+                    <li><a href="https://github.com/thraraujo">GitHub</a></li>
+                    <li><a href="mailto:thiaraujo@id.uff.br">Email</a></li>
+                </ul>
+            </div>
+        </header>
 
-                <li>
-                <strong>Postdoctoral Researcher</strong>, São Paulo State University, Brazil
-                <span>(2023–2024)</span>
-                </li>
+        <!-- Page-specific content -->
+        <div class="content">
+            <main>
+                <section id="home">
+                    <h2>Welcome</h2>
+                    <p>I am a theoretical physicist currently working as a Junior Professor at the Department of Physics of Fluminense Federal University (UFF).</p>
+                    <p>My research interests are in mathematical physics, with emphasis on integrable systems, conformal field theory, algebraic and representation-theoretic structures, and topological strings.</p>
+                </section>
 
-                <li>
-                <strong>Postdoctoral Researcher</strong>, University of São Paulo, Brazil
-                <span>(2023)</span>
-                </li>
+                <section class="academic-overview" aria-label="Academic activities">
+                    <div>
+                        <h2>Research</h2>
+                        <p>Research interests and scientific publications.</p>
+                        <a href="research.html">Research and publications &rarr;</a>
+                    </div>
+                    <div>
+                        <h2>Teaching</h2>
+                        <p>Courses and teaching materials.</p>
+                        <a href="teaching.html">Teaching resources &rarr;</a>
+                    </div>
+                </section>
 
-                <li>
-                <strong>Lecturer</strong>, Federal University of Alagoas, Brazil
-                <span>(2022)</span>
-                </li>
+                <section id="shortcv">
+                    <h2>Academic background</h2>
+                    <ul class="timeline">
+                        <li>
+                            <span class="date">2024–present</span>
+                            <div><strong>Junior Professor</strong><br>Fluminense Federal University, Brazil</div>
+                        </li>
+                        <li>
+                            <span class="date">2023–2024</span>
+                            <div><strong>Postdoctoral Researcher</strong><br>São Paulo State University, Brazil</div>
+                        </li>
+                        <li>
+                            <span class="date">2023</span>
+                            <div><strong>Postdoctoral Researcher</strong><br>University of São Paulo, Brazil</div>
+                        </li>
+                        <li>
+                            <span class="date">2022</span>
+                            <div><strong>Lecturer</strong><br>Federal University of Alagoas, Brazil</div>
+                        </li>
+                        <li>
+                            <span class="date">2019–2021</span>
+                            <div><strong>Postdoctoral Researcher</strong><br>University of Bern, Switzerland</div>
+                        </li>
+                        <li>
+                            <span class="date">2016–2019</span>
+                            <div><strong>Postdoctoral Researcher</strong><br>Asia Pacific Center for Theoretical Physics, South Korea</div>
+                        </li>
+                        <li>
+                            <span class="date">2012–2016</span>
+                            <div><strong>Ph.D. in Physics</strong><br>São Paulo State University, Brazil</div>
+                        </li>
+                        <li>
+                            <span class="date">2010–2012</span>
+                            <div><strong>M.Sc. in Physics</strong><br>São Paulo State University, Brazil</div>
+                        </li>
+                        <li>
+                            <span class="date">2006–2009</span>
+                            <div><strong>B.Sc. in Physics</strong><br>Federal University of Sergipe, Brazil</div>
+                        </li>
+                    </ul>
+                </section>
 
-                <li>
-                <strong>Postdoctoral Researcher</strong>, University of Bern, Switzerland
-                <span>(2019–2021)</span>
-                </li>
-
-                <li>
-                <strong>Postdoctoral Researcher</strong>, Asia Pacific Center for Theoretical Physics, South Korea
-                <span>(2016–2019)</span>
-                </li>
-
-                <li>
-                <strong>Ph.D. in Physics</strong>, São Paulo State University, Brazil
-                <span>(2012–2016)</span>
-                </li>
-
-                <li>
-                <strong>M.Sc. in Physics</strong>, São Paulo State University, Brazil
-                <span>(2010–2012)</span>
-                </li>
-
-                <li>
-                <strong>B.Sc. in Physics</strong>, Federal University of Sergipe, Brazil
-                <span>(2006–2009)</span>
-                </li>
-            </ul>
-        </section>
-        
-        <section id="contact">
-            <h2><u>Contact and Links</u></h2>
-            <p>You can contact me at <i><u>thiaraujo@id.uff.br</u></i></p>
-
-	        <p>
-                Departamento de Física, Instituto de Ciências Exatas<br>
-                Universidade Federal Fluminense,<br>
-                Rua Desembargador Ellis Hermydio Figueira,<br>
-                Aterrado, Volta Redonda - RJ, CEP 27213-145
-            </p>
-
-	    <ul>
-		<li>
-		    <a href="https://github.com/thraraujo" aria-label="Github">Github</a>
-		</li>
-		<li>
-		    <a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true" aria-label="Inspire-HEP">
-		      Inspire-HEP</a>
-		</li>
-		<li>
-		    <a href="https://arxiv.org/a/araujo_t_2.html" aria-label="arXiv">arXiv</a>
-		</li>
-		<li>
-		    <a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en" aria-label="Google Scholar"   >
-		    Google Scholar</a>
-		</li>
-	    </ul>
-        </section>
-    </main>
-    
-    <footer>
-        <p>&#127279; 2026 Thiago</p>
-    </footer>
-
-</div>
+                <section id="contact">
+                    <h2>Contact</h2>
+                    <p><a href="mailto:thiaraujo@id.uff.br">thiaraujo@id.uff.br</a></p>
+                    <address>
+                        Departamento de Física, Instituto de Ciências Exatas<br>
+                        Universidade Federal Fluminense<br>
+                        Rua Desembargador Ellis Hermydio Figueira<br>
+                        Aterrado, Volta Redonda – RJ, CEP 27213-145
+                    </address>
+                </section>
+            </main>
+            <footer>
+                <p>&#127279; 2026 Thiago Araujo</p>
+            </footer>
+        </div>
+    </div>
 </body>
 </html>
