@@ -166,3 +166,16 @@ footer p { margin: 0; }
     .list { flex: auto; width: 100%; }
     #home h2 { font-size: 2rem; }
 }
+
+/* 9. Research page */
+.research-page .page-title { font-size: 2.3rem; }
+.research-interests { list-style: none; padding: 0; margin: 1rem 0 0; }
+.research-interests li { margin-bottom: 1rem; }
+.research-interests p { margin: 0.2rem 0 0; color: var(--muted); }
+.publication-list { padding-left: 1.8rem; }
+.publication-list li { padding-left: 0.3rem; margin-bottom: 1rem; font-size: 0.94rem; }
+.publication-list li::marker { color: var(--muted); }
+.overbar { text-decoration: overline; }
+@media (max-width: 480px) {
+    .research-page .page-title { font-size: 2rem; }
+}
