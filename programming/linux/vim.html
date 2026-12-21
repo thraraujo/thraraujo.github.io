@@ -1,33 +1,88 @@
-
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thiago Araujo</title>
-    <link rel="stylesheet" href="../../styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vim Cheatsheet | Thiago Araujo</title>
+<link href="../../styles.css" rel="stylesheet"/>
 </head>
 <body>
-<div class="container">
-
-    <header>
-        <nav>
-            <ul>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-
-        <section id="linux">
-
-        <p><a href="../../stuff.html">Back</a></p>
-
-        <h1><u>Vim Cheatsheet</u></h1>
-
-
-        <h3>Getting started</h3>
-            <div class="code-block">
+<div class="container layout-sidebar">
+<header class="sidebar">
+<h1>
+<a href="../../index.html">
+      Thiago Araujo
+     </a>
+</h1>
+<p class="affiliation">
+     Theoretical physicist
+     <br/>
+     Fluminense Federal University
+    </p>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="../../index.html">
+        Home
+       </a>
+</li>
+<li>
+<a href="../../research.html">
+        Research
+       </a>
+</li>
+<li>
+<a href="../../teaching.html">
+        Teaching
+       </a>
+</li>
+<li>
+<a aria-current="page" href="../../stuff.html">
+        Personal
+       </a>
+</li>
+</ul>
+</nav>
+<div class="profiles">
+<h2>
+      Academic profiles
+     </h2>
+<ul>
+<li>
+<a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true">
+        INSPIRE-HEP
+       </a>
+</li>
+<li>
+<a href="https://arxiv.org/a/araujo_t_2.html">
+        arXiv
+       </a>
+</li>
+<li>
+<a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en">
+        Google Scholar
+       </a>
+</li>
+<li>
+<a href="https://github.com/thraraujo">
+        GitHub
+       </a>
+</li>
+<li>
+<a href="mailto:thiaraujo@id.uff.br">
+        Email
+       </a>
+</li>
+</ul>
+</div>
+</header>
+<div class="content">
+<main><section id="linux">
+<p><a href="../../stuff.html#tweaks">← Back to Personal</a></p>
+<h2>Vim Cheatsheet</h2>
+<h3>Getting started</h3>
+<div class="code-block">
                 vim file                    # Open file.
                 vim file1 file2             # Open file1 and file2
                 vim -R file                 # Open file in read mode
@@ -48,10 +103,8 @@
                 :set spell                  # Start the spell checking
                 :set cc=100                 # Creates a vertical line at character 100 (cc=colorcolumn)
             </div>
-
-
-        <h3>Navigation</h3>
-            <div class="code-block">
+<h3>Navigation</h3>
+<div class="code-block">
                 h                           # Left
                 j                           # Down
                 k                           # Up
@@ -86,20 +139,17 @@
                 ]]                          # Go to the beginning of the next section
 
             </div>
-        <p>
+<p>
         If we consider the notation _nh_, where _n_ is a number known as _replication factor_, the left
         motion is repeated _n_ times. As an example, we have the equivalence: _4h = hhhh_. The same is
         true for _j_, _k_ and _l_.
         </p>
-
-        <p> 
+<p> 
         If we write _nG_, where _n_, the cursor goes to line _n_. The same is true for the other motions.
         Then, 1G is equivalent to gg.
         </p>
-
-
-        <h3>Editing</h3>
-            <div class="code-block">
+<h3>Editing</h3>
+<div class="code-block">
                 i                           # Insert cursor goes to the beginning of the block cursor
                 I                           # Insert cursor goes to the beginning of the line
                 0i                          # Insert cursor goes to the beginning of the line.
@@ -140,18 +190,15 @@
                 gq                          # Format paragraph
                 gwip                        # Reflow paragraph
             </div>
-        <p>
+<p>
         When we delete a character, word or line, vim saves the deleted object in a
         temporary register, so we can recover this deletion as long as we do not delete
         any other object. We have seen that we undo this deletion with the command _u_.
         It also true that we can paste the deleted object in a new place. Let us take a
         look on these commands.
         </p>
-
-
-
-        <h3>Copy and Paste</h3>
-            <div class="code-block">
+<h3>Copy and Paste</h3>
+<div class="code-block">
                 yw                          # Yank (Copy) word
                 yy                          # Yank the whole line
                 Y                           # Yank the whole line. Equivalent to yy
@@ -162,10 +209,8 @@
                 "+y                         # Yank into the system clipboard
                 "+p                         # Paste from the system clipboard
             </div>
-
-
-        <h3>Search</h3>
-            <div class="code-block">
+<h3>Search</h3>
+<div class="code-block">
                 /pattern                    # Search pattern forward
                 ?pattern                    # Search pattern backward
                 n                           # Repeat search in the same direction
@@ -173,15 +218,13 @@
                 /                           # Repeat search forward
                 ?                           # Repeat search backward
             </div>
-
-
-        </section>
-        
-    </main>
-
-    <footer>
-    </footer>
-
+</section></main>
+<footer>
+<p>
+      🄯 2026 Thiago Araujo
+     </p>
+</footer>
+</div>
 </div>
 </body>
 </html>

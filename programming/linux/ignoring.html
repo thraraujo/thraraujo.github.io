@@ -1,65 +1,119 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thiago Araujo</title>
-    <link rel="stylesheet" href="../../styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ignoring Command Output in Linux | Thiago Araujo</title>
+<link href="../../styles.css" rel="stylesheet"/>
 </head>
 <body>
-<div class="container">
-
-    <header>
-        <nav>
-            <ul>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-
-        <section id="linux">
-
-        <p><a href="../../stuff.html">Back</a></p>
-
-        <h1><u>Ignoring Command Output in Linux</u></h1>
-
-        <p>
+<div class="container layout-sidebar">
+<header class="sidebar">
+<h1>
+<a href="../../index.html">
+      Thiago Araujo
+     </a>
+</h1>
+<p class="affiliation">
+     Theoretical physicist
+     <br/>
+     Fluminense Federal University
+    </p>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="../../index.html">
+        Home
+       </a>
+</li>
+<li>
+<a href="../../research.html">
+        Research
+       </a>
+</li>
+<li>
+<a href="../../teaching.html">
+        Teaching
+       </a>
+</li>
+<li>
+<a aria-current="page" href="../../stuff.html">
+        Personal
+       </a>
+</li>
+</ul>
+</nav>
+<div class="profiles">
+<h2>
+      Academic profiles
+     </h2>
+<ul>
+<li>
+<a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true">
+        INSPIRE-HEP
+       </a>
+</li>
+<li>
+<a href="https://arxiv.org/a/araujo_t_2.html">
+        arXiv
+       </a>
+</li>
+<li>
+<a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en">
+        Google Scholar
+       </a>
+</li>
+<li>
+<a href="https://github.com/thraraujo">
+        GitHub
+       </a>
+</li>
+<li>
+<a href="mailto:thiaraujo@id.uff.br">
+        Email
+       </a>
+</li>
+</ul>
+</div>
+</header>
+<div class="content">
+<main><section id="linux">
+<p><a href="../../stuff.html#tweaks">← Back to Personal</a></p>
+<h2>Ignoring Command Output in Linux</h2>
+<p>
           In Linux, you can ignore the output of a command by
           redirecting it to <code>/dev/null</code>, a special file
           that discards all data written to it. There are different
           ways to ignore various types of output:
         </p>
+<div class="code-block">
+                command &gt; /dev/null # To ignore the standard output of a command
 
-            <div class="code-block">
-                command > /dev/null # To ignore the standard output of a command
+                command 2&gt; /dev/null # To ignore the standard error of a command
 
-                command 2> /dev/null # To ignore the standard error of a command
-
-                command > /dev/null 2>&1 # To ignore both the standard output and standard error of a command
+                command &gt; /dev/null 2&gt;&amp;1 # To ignore both the standard output and standard error of a command
 
 
                 # Examples: 
 
-                ls > /dev/null # If you want to ignore the standard output of ls
+                ls &gt; /dev/null # If you want to ignore the standard output of ls
 
-                ls /root 2> /dev/null # If you want to ignore the standard error of ls (e.g., when it encounters a directory it cannot access)
+                ls /root 2&gt; /dev/null # If you want to ignore the standard error of ls (e.g., when it encounters a directory it cannot access)
 
-                ls /root > /dev/null 2>&1 # If you want to ignore both the standard output and standard error of ls
+                ls /root &gt; /dev/null 2&gt;&amp;1 # If you want to ignore both the standard output and standard error of ls
 
-                command &>/dev/null # In Bash, you can use &>/dev/null to ignore both stdout and stderr
+                command &amp;&gt;/dev/null # In Bash, you can use &amp;&gt;/dev/null to ignore both stdout and stderr
 
-                ls /some/directory > /dev/null 2>&1 # To ignore the output of a command that lists the contents of a directory
+                ls /some/directory &gt; /dev/null 2&gt;&amp;1 # To ignore the output of a command that lists the contents of a directory
             </div>
-
-
-        </section>
-        
-    </main>
-
-    <footer>
-    </footer>
-
+</section></main>
+<footer>
+<p>
+      🄯 2026 Thiago Araujo
+     </p>
+</footer>
+</div>
 </div>
 </body>
 </html>

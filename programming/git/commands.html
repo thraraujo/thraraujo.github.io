@@ -1,79 +1,122 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thiago Araujo</title>
-    <link rel="stylesheet" href="../../styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Some Useful Git Commands | Thiago Araujo</title>
+<link href="../../styles.css" rel="stylesheet"/>
 </head>
 <body>
-<div class="container">
-
-    <header>
-        <nav>
-            <ul>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-
-        <section id="git">
-
-        <p><a href="../../stuff.html">Back</a></p>
-
-        <h1><u>Some Useful Git Commands</u></h1>
-
-
-        <h3>Push a tag to remote</h3>
-
-            <div class="code-block">
-                <pre><code>
+<div class="container layout-sidebar">
+<header class="sidebar">
+<h1>
+<a href="../../index.html">
+      Thiago Araujo
+     </a>
+</h1>
+<p class="affiliation">
+     Theoretical physicist
+     <br/>
+     Fluminense Federal University
+    </p>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="../../index.html">
+        Home
+       </a>
+</li>
+<li>
+<a href="../../research.html">
+        Research
+       </a>
+</li>
+<li>
+<a href="../../teaching.html">
+        Teaching
+       </a>
+</li>
+<li>
+<a aria-current="page" href="../../stuff.html">
+        Personal
+       </a>
+</li>
+</ul>
+</nav>
+<div class="profiles">
+<h2>
+      Academic profiles
+     </h2>
+<ul>
+<li>
+<a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true">
+        INSPIRE-HEP
+       </a>
+</li>
+<li>
+<a href="https://arxiv.org/a/araujo_t_2.html">
+        arXiv
+       </a>
+</li>
+<li>
+<a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en">
+        Google Scholar
+       </a>
+</li>
+<li>
+<a href="https://github.com/thraraujo">
+        GitHub
+       </a>
+</li>
+<li>
+<a href="mailto:thiaraujo@id.uff.br">
+        Email
+       </a>
+</li>
+</ul>
+</div>
+</header>
+<div class="content">
+<main>
+<section id="git">
+<p><a href="../../stuff.html#tweaks">← Back to Personal</a></p>
+<h2>Some Useful Git Commands</h2>
+<h3>Push a tag to remote</h3>
+<div class="code-block">
+<pre><code>
                 git push origin <tag_name>
 
                 # not recommended
                 git push --tags
-                </code></pre>
-            </div>
-            <p>See more: <a
-              href="https://stackoverflow.com/questions/5195859/how-do-you-push-a-tag-to-a-remote-repository-using-git"
-                class="external-link" target="_blank" rel="noopener">push a tag to a remote</a></p>
-
-
-
-        <h3>Tag to older commit</h3>
-
-            <div class="code-block">
-                <pre><code>
+                </tag_name></code></pre>
+</div>
+<p>See more: <a class="external-link" href="https://stackoverflow.com/questions/5195859/how-do-you-push-a-tag-to-a-remote-repository-using-git" rel="noopener" target="_blank">push a tag to a remote</a></p>
+<h3>Tag to older commit</h3>
+<div class="code-block">
+<pre><code>
                 git tag v1.2 9fceb02
 
                 # with message 
                 git tag -a v1.2 9fceb02 -m "Message here"
                 </code></pre>
-            </div>
-            <p>See more: <a
-                           href="https://stackoverflow.com/questions/4404172/how-to-tag-an-older-commit-in-git"
-                class="external-link" target="_blank" rel="noopener">push a tag to a remote</a></p>
-
-
-        <h3>Forget deleted branches</h3>
-
-            <div class="code-block">
-                <pre><code>
+</div>
+<p>See more: <a class="external-link" href="https://stackoverflow.com/questions/4404172/how-to-tag-an-older-commit-in-git" rel="noopener" target="_blank">push a tag to a remote</a></p>
+<h3>Forget deleted branches</h3>
+<div class="code-block">
+<pre><code>
                 git remote prune origin
                 </code></pre>
-            </div>
-            <p>See more: <a
-                           href="https://stackoverflow.com/questions/5094293/git-remote-branch-deleted-but-still-it-appears-in-branch-a"
-                class="external-link" target="_blank" rel="noopener">push a tag to a remote</a></p>
-
-        </section>
-        
-    </main>
-
-    <footer>
-    </footer>
-
+</div>
+<p>See more: <a class="external-link" href="https://stackoverflow.com/questions/5094293/git-remote-branch-deleted-but-still-it-appears-in-branch-a" rel="noopener" target="_blank">push a tag to a remote</a></p>
+</section>
+</main>
+<footer>
+<p>
+      🄯 2026 Thiago Araujo
+     </p>
+</footer>
+</div>
 </div>
 </body>
 </html>

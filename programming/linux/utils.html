@@ -1,43 +1,95 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thiago Araujo</title>
-    <link rel="stylesheet" href="../../styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Utilities | Thiago Araujo</title>
+<link href="../../styles.css" rel="stylesheet"/>
 </head>
 <body>
-<div class="container">
-
-    <header>
-        <nav>
-            <ul>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-
-        <section id="linux">
-
-        <p><a href="../../stuff.html">Back</a></p>
-
-        <h1><u>Utilities</u></h1>
-
-
-        <h3>Pdftk utility</h3>
-        <p>This is a good utility to merge pdfs. The basic command to merge pdfs 01.pdf 
+<div class="container layout-sidebar">
+<header class="sidebar">
+<h1>
+<a href="../../index.html">
+      Thiago Araujo
+     </a>
+</h1>
+<p class="affiliation">
+     Theoretical physicist
+     <br/>
+     Fluminense Federal University
+    </p>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="../../index.html">
+        Home
+       </a>
+</li>
+<li>
+<a href="../../research.html">
+        Research
+       </a>
+</li>
+<li>
+<a href="../../teaching.html">
+        Teaching
+       </a>
+</li>
+<li>
+<a aria-current="page" href="../../stuff.html">
+        Personal
+       </a>
+</li>
+</ul>
+</nav>
+<div class="profiles">
+<h2>
+      Academic profiles
+     </h2>
+<ul>
+<li>
+<a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true">
+        INSPIRE-HEP
+       </a>
+</li>
+<li>
+<a href="https://arxiv.org/a/araujo_t_2.html">
+        arXiv
+       </a>
+</li>
+<li>
+<a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en">
+        Google Scholar
+       </a>
+</li>
+<li>
+<a href="https://github.com/thraraujo">
+        GitHub
+       </a>
+</li>
+<li>
+<a href="mailto:thiaraujo@id.uff.br">
+        Email
+       </a>
+</li>
+</ul>
+</div>
+</header>
+<div class="content">
+<main><section id="linux">
+<p><a href="../../stuff.html#tweaks">← Back to Personal</a></p>
+<h2>Utilities</h2>
+<h3>Pdftk utility</h3>
+<p>This is a good utility to merge pdfs. The basic command to merge pdfs 01.pdf 
         and 02.pdf is the following</p>
-
-            <div class="code-block">
+<div class="code-block">
                 pdftk 01.pdf 02.pdf cat output merged.pdf
             </div>
-
-
-        <h3>GPG File</h3>
-
-        <p>Commands</p>
-            <div class="code-block">
+<h3>GPG File</h3>
+<p>Commands</p>
+<div class="code-block">
                  tar -cf folder.tar.gz folder                          # create tar file
 
                  gpg -c --no-symkey-cache --cipher-algo AES256 file   # create gpg file
@@ -46,30 +98,24 @@
 
                  gpg file.gpg                                          # open file
             </div>
-
-            <p>See more on the mental outlaw channel: 'Do this before putting your files in the cloud'</p>
-
-
-        <h3>Burn Live USB</h3>
-
-        <p>Here we learn how to burn a flesh drive with Linux using the dd util.
+<p>See more on the mental outlaw channel: 'Do this before putting your files in the cloud'</p>
+<h3>Burn Live USB</h3>
+<p>Here we learn how to burn a flesh drive with Linux using the dd util.
           The information below can be found here:
-          <a href="https://arcolinux.com/everything-you-need-to-know-about-burning-an-iso-to-usb/"
-                         class="external-link" target="_blank" rel="noopener">Burn USB with dd</a>
-        </p>
-            <div class="code-block">
+          <a class="external-link" href="https://arcolinux.com/everything-you-need-to-know-about-burning-an-iso-to-usb/" rel="noopener" target="_blank">Burn USB with dd</a>
+</p>
+<div class="code-block">
                 sudo fdisk -l               # See drive. It might be something like: /dev/sda or /dev/sdb.
 
-                sudo dd bs=4M if=/path/to/arcolinux...iso of=/dev/sdX status=progress && sync
+                sudo dd bs=4M if=/path/to/arcolinux...iso of=/dev/sdX status=progress &amp;&amp; sync
             </div>
-
-        </section>
-        
-    </main>
-
-    <footer>
-    </footer>
-
+</section></main>
+<footer>
+<p>
+      🄯 2026 Thiago Araujo
+     </p>
+</footer>
+</div>
 </div>
 </body>
 </html>

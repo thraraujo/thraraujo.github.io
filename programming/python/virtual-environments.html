@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Python virtual environments | Thiago Araujo</title>
+<link href="../../styles.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="container layout-sidebar">
+<header class="sidebar">
+<h1>
+<a href="../../index.html">
+      Thiago Araujo
+     </a>
+</h1>
+<p class="affiliation">
+     Theoretical physicist
+     <br/>
+     Fluminense Federal University
+    </p>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="../../index.html">
+        Home
+       </a>
+</li>
+<li>
+<a href="../../research.html">
+        Research
+       </a>
+</li>
+<li>
+<a href="../../teaching.html">
+        Teaching
+       </a>
+</li>
+<li>
+<a aria-current="page" href="../../stuff.html">
+        Personal
+       </a>
+</li>
+</ul>
+</nav>
+<div class="profiles">
+<h2>
+      Academic profiles
+     </h2>
+<ul>
+<li>
+<a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true">
+        INSPIRE-HEP
+       </a>
+</li>
+<li>
+<a href="https://arxiv.org/a/araujo_t_2.html">
+        arXiv
+       </a>
+</li>
+<li>
+<a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en">
+        Google Scholar
+       </a>
+</li>
+<li>
+<a href="https://github.com/thraraujo">
+        GitHub
+       </a>
+</li>
+<li>
+<a href="mailto:thiaraujo@id.uff.br">
+        Email
+       </a>
+</li>
+</ul>
+</div>
+</header>
+<div class="content">
+<main>
+<section id="python">
+<p><a href="../../stuff.html#tweaks">← Back to Personal</a></p>
+<h2>Python virtual environments</h2>
+<p>
+            The new versions of my beloved GNU/Linux have made it difficult to
+            pip-install some obscure Python packages. Apparently, developers don't
+            think their users are capable of making wise judgments regarding the
+            usability of their systems… and they're probably right. Anyone with
+            two functional neurons can see that the GNU/Linux community has some…
+            anyway, I digress.
+         </p>
+<p>
+            The important thing now is that I need to create a virtual environment
+            to carry out my inconsequential experiments... probably with Docker, but here
+            I just want to do it for my Jupyter Lab calculations. 
+        </p>
+<p>
+            So, run the commad below to create and activate the Python virtual environment:
+        </p>
+<div class="code-block">
+            python -m venv my-virtual-env
+
+            source my-virtual-env/bin/activate
+            </div>
+<p>
+          Now we can have some fun pip-installing all my stuff... and to make it permanent
+          and reinstall it in other machine, just do:
+        </p>
+<div class="code-block">
+            pip freeze &gt; requirements.txt
+
+            pip install -r requirements.txt
+            </div>
+<p>
+          That's all folks!!
+        </p>
+</section>
+</main>
+<footer>
+<p>
+      🄯 2026 Thiago Araujo
+     </p>
+</footer>
+</div>
+</div>
+</body>
+</html>

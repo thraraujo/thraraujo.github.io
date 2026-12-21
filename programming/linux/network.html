@@ -1,34 +1,89 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thiago Araujo</title>
-    <link rel="stylesheet" href="../../styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MAC Address | Thiago Araujo</title>
+<link href="../../styles.css" rel="stylesheet"/>
 </head>
 <body>
-<div class="container">
-
-    <header>
-        <nav>
-            <ul>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-
-        <section id="network">
-
-        <p><a href="../../stuff.html">Back</a></p>
-
-        <h1><u>MAC Address</u></h1>
-
-            <p>MAC means <b>Medium Access Control</b>.</p>
-
-            <p>I can see the MAC address of my device with:</b>
-
-            <div class="code-block">
+<div class="container layout-sidebar">
+<header class="sidebar">
+<h1>
+<a href="../../index.html">
+      Thiago Araujo
+     </a>
+</h1>
+<p class="affiliation">
+     Theoretical physicist
+     <br/>
+     Fluminense Federal University
+    </p>
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="../../index.html">
+        Home
+       </a>
+</li>
+<li>
+<a href="../../research.html">
+        Research
+       </a>
+</li>
+<li>
+<a href="../../teaching.html">
+        Teaching
+       </a>
+</li>
+<li>
+<a aria-current="page" href="../../stuff.html">
+        Personal
+       </a>
+</li>
+</ul>
+</nav>
+<div class="profiles">
+<h2>
+      Academic profiles
+     </h2>
+<ul>
+<li>
+<a href="https://inspirehep.net/authors/1322812?ui-citation-summary=true">
+        INSPIRE-HEP
+       </a>
+</li>
+<li>
+<a href="https://arxiv.org/a/araujo_t_2.html">
+        arXiv
+       </a>
+</li>
+<li>
+<a href="https://scholar.google.com/citations?user=KDTg_D8AAAAJ&amp;hl=en">
+        Google Scholar
+       </a>
+</li>
+<li>
+<a href="https://github.com/thraraujo">
+        GitHub
+       </a>
+</li>
+<li>
+<a href="mailto:thiaraujo@id.uff.br">
+        Email
+       </a>
+</li>
+</ul>
+</div>
+</header>
+<div class="content">
+<main><section id="network">
+<p><a href="../../stuff.html#tweaks">← Back to Personal</a></p>
+<h2>MAC Address</h2>
+<p>MAC means <b>Medium Access Control</b>.</p>
+<p>I can see the MAC address of my device with:
+<div class="code-block">
             $ ifconfig # see the field *ether* entry.
 
             $ ip link show
@@ -36,21 +91,19 @@
             $ cat /sys/class/net/*/address # it shows several addresses
             $ cat /sys/class/net/wlp0s20f3/address # this seems to be the most convenient
                 </div>
-
-        <p>In order to check my network, I install the util `nmap`, and I scan my network</p>
-            <div class="code-block">
+<p>In order to check my network, I install the util `nmap`, and I scan my network</p>
+<div class="code-block">
             $ sudo nmap -sP 192.168.15.0/24
 
             $ arp -a # I can check the MAC addresses of devices connected to my network.
                 </div>
-
-        </section>
-        
-    </main>
-
-    <footer>
-    </footer>
-
+</p></section></main>
+<footer>
+<p>
+      🄯 2026 Thiago Araujo
+     </p>
+</footer>
+</div>
 </div>
 </body>
 </html>
